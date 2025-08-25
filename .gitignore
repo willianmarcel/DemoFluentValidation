@@ -1,0 +1,84 @@
+# .NET Core and Visual Studio temporary files, build results, and caches
+
+## User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## JetBrains Rider files
+.idea/
+*.sln.iml
+
+## Visual Studio / VS Code configuration folder
+.vs/
+.vscode/
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+Log/
+
+## NuGet packages
+*.nupkg
+*.snupkg
+[Pp]ackages/
+# Exclua a pasta de pacotes se você não estiver usando o recurso 'packages.config' (a maioria dos projetos .NET Core/5+ não usa)
+# No entanto, é bom mantê-lo por segurança.
+
+## User Secrets
+secrets.json
+
+## Local database files
+*.mdf
+*.ldf
+
+## Test results and coverage reports
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.VisualState.xml
+*.trx
+*.coverlet.json
+*.opencover.xml
+*.codecov.xml
+sonarqube-generic-coverage.xml
+coverage.json
+coverage.cobertura.xml
+
+## Publish profiles
+*.pubxml
+*.pubxml.user
+*.publish.xml
+
+## Runtime files
+[Ww]wwroot/dist
+appsettings.Development.json
+
+## Miscellaneous
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+*.lock.json
+*.exe
+*.dll
+*.pdb
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
